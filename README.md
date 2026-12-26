@@ -15,37 +15,37 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    19 hrs 9 mins       ██████████████████████░░░   89.77 % 
-Markdown                 1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
-TypeScript               36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
-JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Other                    15 hrs 58 mins      ██████████████████████░░░   87.97 % 
+Markdown                 1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
+TypeScript               36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
+JavaScript               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 💻 Operating System: 
-Mac                      21 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      18 hrs 9 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 39 mins (63.96%)
+⏱ AI Coding Time: 13 hrs 20 mins (73.52%)
 
 ✍️ 197 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 30,257,234 Input Tokens, 4,132,819 Output Tokens
+🔤 30,617,366 Input Tokens, 4,119,421 Output Tokens
 
-💵 $1210.21 Estimated AI Cost This Week
+💵 $1219.77 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 94 AI Prompts
+🧠 28 AI Sessions, 80 AI Prompts
 
 GPT                      200 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 594 characters per prompt
+📄 Detailed Prompter — average 708 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 23:07:25 UTC
+ Last Updated on 26/12/2026 22:14:36 UTC
 <!--END_SECTION:waka-->
